@@ -1,0 +1,52 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+    background: whitesmoke;
+    font-family: Arial;
+}
+
+header {
+  background: rgb(48, 167, 131);
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
+
+.box {
+  border: 2px solid black;
+  margin: 20px;  
+  padding: 20px; 
+  background:rgb(224, 226, 226);
+}
+
+.item {
+  border: 1px solid black;
+  margin: 10px 0;
+  padding: 10px;
+  background-color: white;
+}
+
+button {
+  margin-top: 10px;
+  padding: 8px 12px;
+  background: rgb(39, 121, 73);
+  color: white;
+  border: none;
+}
+
+input, textarea {
+  width: 100%;
+  margin: 10px 0;
+  padding: 10px;
+}
+
+footer {
+  text-align: center;
+  background: rgb(38, 61, 82);
+  color: white;
+  padding: 10px;
+}

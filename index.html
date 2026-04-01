@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Position Demonstration</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- 1. STATIC (Default behavior) -->
+    <header class="static-header">
+        <h1>Position Property Demo</h1>
+        <p>This header is <strong>position: static</strong>. It just sits normally at the top of the page flow.</p>
+    </header>
+
+    <!-- 2. STICKY (Navbar) -->
+    <nav class="sticky-navbar">
+        <h2><strong>position: sticky</strong> Navbar</h2>
+        <p>Scroll down! I will stick to the top of your screen.</p>
+    </nav>
+
+    <main class="content">
+        <section class="demo-section">
+            <h2>Scroll down to see the magic...</h2>
+            <br>
+
+            <!-- 3. RELATIVE AND ABSOLUTE -->
+            <div class="relative-container">
+                <h3><strong>position: relative</strong> Container</h3>
+                <p>This box acts as a "cage" for any absolute children inside it.</p>
+
+                <!-- Absolute child element -->
+                <div class="absolute-badge">
+                    <strong>position: absolute</strong><br>Badge
+                </div>
+            </div>
+
+            <!-- Fake content to allow for scrolling -->
+            <div class="spacer">Keep scrolling...</div>
+            <div class="spacer" style="background:none;">Almost there...</div>
+        </section>
+    </main>
+
+    <!-- 4. FIXED -->
+    <button class="fixed-button" onclick="window.scrollTo(0,0)">
+        <strong>position: fixed</strong><br>Top
+    </button>
+
+</body>
+</html>
